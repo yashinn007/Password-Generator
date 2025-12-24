@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+
+        <div class="inputBox">
+            <input type="text" class="passBox" id="passBox" />
+
+            <i id="copyIcon" class="fa-regular fa-clipboard"></i>
+
+            <i id="checkIcon" class="fa-solid fa-check"></i>
+        </div>
+
+        <input type="range" min="1" max="20" value="8" id="inputSlider">
+
+      <div class="row">
+          <p>Password Length</p>
+          <span id="sliderValue"></span>
+      </div>
+      
+      <div class="row">
+          <label for="lowerCase">Include LowerCase Letters (a-z)</label>
+          <input type="checkbox" name="lowerCase" id="lowerCase" checked>
+      </div>
+      <div class="row">
+          <label for="upperCase">Include UpperCase Letters (A-Z)</label>
+          <input type="checkbox" name="upperCase" id="upperCase" checked>
+      </div>
+      <div class="row">
+          <label for="numbers">Include Numbers (0-9)</label>
+          <input type="checkbox" name="numbers" id="numbers" checked>
+      </div>
+      <div class="row">
+          <label for="symbols">Include Symbols (@#$)</label>
+          <input type="checkbox" name="symbols" id="symbols" checked> 
+      </div>
+
+        <button type="button" class="genBtn" id="genBtn">Generate Password</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
